@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eyes-on"
+version = "0.1.0"
+description = "Show an image or play a video in a desktop window and return the human's choice to the command line - a human-in-the-loop helper for AI agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Zhanbo Shi", email = "shizhanbo123456@163.com" },
+]
+keywords = ["cli", "human-in-the-loop", "image", "video", "tkinter", "ffmpeg", "ai-agent"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "Pillow>=9.1",
+]
+
+[project.scripts]
+eyes-on = "eyes_on:main"
+
+[tool.setuptools]
+py-modules = ["eyes_on"]
